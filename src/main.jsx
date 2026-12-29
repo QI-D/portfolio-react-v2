@@ -203,7 +203,7 @@ function About() {
 function Footer() { return <footer className="footer"><div className="container">© {new Date().getFullYear()} Qi Dang</div></footer>; }
 
 function App() {
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#141c2a' : '#f6f5f0');
