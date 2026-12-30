@@ -214,6 +214,11 @@ body:has(.project-dialog[open]) { overflow: hidden; }
   nav { gap: 22px; font-size: 13px; }
   .hero h1 { font-size: 42px; }
 }
+@media (max-width: 460px) {
+  .focus-strip { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .focus-label { width: auto; }
+  .focus-strip span:not(:first-child)::before { margin: 0 10px 0 0; flex-shrink: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .role-caret { animation: none; }
